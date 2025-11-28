@@ -1,0 +1,10 @@
+{
+  "user_id": "user-2",
+  "location": { "district": "B", "lat": 13.0, "lon": 78.0 },
+  "job": { "task_type": "harvest", "crop": "rice", "area_hectares": 1.0, "soil_type": "clay", "terrain": "wet", "start_date": "2025-12-05", "duration_days": 1, "special_requirements": [] },
+  "renter": { "budget_per_day": 800.0, "experience_level": "expert", "preferred_brands": ["AgriMax"], "accepts_operator": true },
+  "inventory": [
+    { "machine_id": "m-2", "type": "harvester", "make": "AgriMax", "model": "H-200", "power_hp": 120, "implements": ["harvest"], "min_rental_per_day": 700.0, "availability": [{"from":"2025-12-01","to":"2025-12-31"}], "terrain_suitability":["wet","flat"], "suitable_tasks":["harvest"], "operator_required": true, "skill_required": "expert", "rating": 4.8 }
+  ],
+  "context": { "weather_forecast": { "precip_mm_next_7_days": 10 }, "distance_to_owner_km": 25 }
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="g3" x1="0" x2="1">
+      <stop offset="0" stop-color="#9ad3a8"/>
+      <stop offset="1" stop-color="#4a8a3c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g3)"/>
+  <g transform="translate(140,120)" fill="#fff" opacity="0.95">
+    <rect x="0" y="470" width="920" height="200" fill="#fff" opacity="0.06"/>
+    <g transform="translate(100,400)">
+      <circle cx="60" cy="60" r="48" fill="#fff" opacity="0.06"/>
+      <text x="210" y="80" font-size="40" font-family="Arial" fill="#fff">FIELDS</text>
+    </g>
+  </g>
+</svg>

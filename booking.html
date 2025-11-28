@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Booking - Recommendations</title>
+    <script src="/scripts/recommendations.js"></script>
+    <style>
+      .rec-card { border-radius:4px; background:#fff; }
+    </style>
+  </head>
+  <body>
+    <h1>Booking</h1>
+    <div id="recommendations">Loading recommendations...</div>
+
+    <script>
+      // Example placeholder payload; in a real page the booking form should populate this.
+      window.recommendationPayload = window.recommendationPayload || {
+        user_id: 'demo-user',
+        location: { district: 'Demo', lat: 12.0, lon: 77.0 },
+        job: { task_type: 'plough', crop: 'wheat', area_hectares: 1.0, soil_type: 'loam', terrain: 'flat', start_date: '2025-12-01', duration_days: 1, special_requirements: [] },
+        renter: { budget_per_day: 500.0, experience_level: 'intermediate', preferred_brands: [], accepts_operator: false },
+        inventory: [],
+        context: { weather_forecast: { precip_mm_next_7_days: 0 }, distance_to_owner_km: 10 }
+      };
+    </script>
+  </body>
+  </html>

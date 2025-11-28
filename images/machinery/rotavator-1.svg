@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="100%" height="100%" fill="#fff8e1"/>
+  <g transform="translate(40,60)">
+    <rect x="80" y="240" width="520" height="80" rx="8" fill="#ffe082"/>
+    <g transform="translate(120,200)">
+      <rect x="0" y="0" width="360" height="40" rx="6" fill="#ffb74d"/>
+      <path d="M0 40 q40 20 80 0 q40 20 80 0 q40 20 80 0" stroke="#6d4c41" stroke-width="10" fill="none" stroke-linecap="round"/>
+    </g>
+    <text x="120" y="180" font-size="30" fill="#6d4c41" font-family="Segoe UI, Arial">Rotavator</text>
+  </g>
+</svg>

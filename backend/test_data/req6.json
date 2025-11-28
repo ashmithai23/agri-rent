@@ -1,0 +1,10 @@
+{
+  "user_id": "user-6",
+  "location": { "district": "F", "lat": 15.0, "lon": 80.0 },
+  "job": { "task_type": "leveling", "crop": "sugarcane", "area_hectares": 6.0, "soil_type": "clay", "terrain": "flat", "start_date": "2025-12-20", "duration_days": 2, "special_requirements": [] },
+  "renter": { "budget_per_day": 1000.0, "experience_level": "expert", "preferred_brands": [], "accepts_operator": true },
+  "inventory": [
+    { "machine_id": "m-6", "type": "grader", "make": "GradeAll", "model": "G-30", "power_hp": 150, "implements": ["leveling"], "min_rental_per_day": 900.0, "availability": [{"from":"2025-12-20","to":"2025-12-22"}], "terrain_suitability":["flat"], "suitable_tasks":["leveling"], "operator_required": false, "skill_required": "expert", "rating": 4.7 }
+  ],
+  "context": { "weather_forecast": { "precip_mm_next_7_days": 0 }, "distance_to_owner_km": 8 }
+}

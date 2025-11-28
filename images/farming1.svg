@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1">
+      <stop offset="0" stop-color="#7bbf5a"/>
+      <stop offset="1" stop-color="#2f6b2f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g1)"/>
+  <g transform="translate(120,100)" fill="#fff" opacity="0.95">
+    <rect x="0" y="450" width="960" height="200" fill="#e7ca7a" opacity="0.15"/>
+    <g transform="translate(0,30)">
+      <path d="M40 520 q80 -60 160 0 q80 -60 160 0 q80 -60 160 0 q80 -60 160 0" stroke="#c98f2b" stroke-width="12" fill="none" stroke-linecap="round"/>
+      <circle cx="160" cy="420" r="70" fill="#fff" opacity="0.06"/>
+    </g>
+    <g transform="translate(60,380)">
+      <rect x="0" y="0" width="220" height="110" rx="10" fill="#fff" opacity="0.08"/>
+      <text x="110" y="68" font-size="36" font-family="Arial" text-anchor="middle" fill="#fff">TRACTOR</text>
+    </g>
+  </g>
+</svg>

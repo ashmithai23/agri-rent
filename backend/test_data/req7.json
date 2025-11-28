@@ -1,0 +1,10 @@
+{
+  "user_id": "user-7",
+  "location": { "district": "G", "lat": 16.0, "lon": 81.0 },
+  "job": { "task_type": "plough", "crop": "barley", "area_hectares": 2.0, "soil_type": "sandy", "terrain": "hilly", "start_date": "2025-12-02", "duration_days": 1, "special_requirements": [] },
+  "renter": { "budget_per_day": 450.0, "experience_level": "novice", "preferred_brands": [], "accepts_operator": false },
+  "inventory": [
+    { "machine_id": "m-7", "type": "tractor", "make": "HillFarm", "model": "H-7", "power_hp": 40, "implements": ["plough"], "min_rental_per_day": 420.0, "availability": [{"from":"2025-12-01","to":"2025-12-05"}], "terrain_suitability":["hilly"], "suitable_tasks":["plough"], "operator_required": false, "skill_required": "intermediate", "rating": 4.1 }
+  ],
+  "context": { "weather_forecast": { "precip_mm_next_7_days": 3 }, "distance_to_owner_km": 3 }
+}

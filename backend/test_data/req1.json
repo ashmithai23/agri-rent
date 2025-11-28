@@ -1,0 +1,10 @@
+{
+  "user_id": "user-1",
+  "location": { "district": "A", "lat": 12.0, "lon": 77.0 },
+  "job": { "task_type": "plough", "crop": "wheat", "area_hectares": 2.5, "soil_type": "loam", "terrain": "flat", "start_date": "2025-12-01", "duration_days": 2, "special_requirements": [] },
+  "renter": { "budget_per_day": 500.0, "experience_level": "intermediate", "preferred_brands": [], "accepts_operator": false },
+  "inventory": [
+    { "machine_id": "m-1", "type": "tractor", "make": "FarmCo", "model": "X1", "power_hp": 50, "implements": ["plough"], "min_rental_per_day": 400.0, "availability": [{"from":"2025-12-01","to":"2025-12-10"}], "terrain_suitability":["flat"], "suitable_tasks":["plough"], "operator_required": false, "skill_required": "novice", "rating": 4.2 }
+  ],
+  "context": { "weather_forecast": { "precip_mm_next_7_days": 1 }, "distance_to_owner_km": 10 }
+}

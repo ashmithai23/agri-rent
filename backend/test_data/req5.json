@@ -1,0 +1,10 @@
+{
+  "user_id": "user-5",
+  "location": { "district": "E", "lat": 14.0, "lon": 79.0 },
+  "job": { "task_type": "harvest", "crop": "maize", "area_hectares": 5.0, "soil_type": "silty", "terrain": "flat", "start_date": "2025-12-15", "duration_days": 3, "special_requirements": [] },
+  "renter": { "budget_per_day": 600.0, "experience_level": "intermediate", "preferred_brands": [], "accepts_operator": false },
+  "inventory": [
+    { "machine_id": "m-5", "type": "harvester", "make": "HarvestPro", "model": "HP-1", "power_hp": 90, "implements": ["harvest"], "min_rental_per_day": 650.0, "availability": [{"from":"2025-12-16","to":"2025-12-20"}], "terrain_suitability":["flat"], "suitable_tasks":["harvest"], "operator_required": true, "skill_required": "intermediate", "rating": 4.0 }
+  ],
+  "context": { "weather_forecast": { "precip_mm_next_7_days": 5 }, "distance_to_owner_km": 12 }
+}

@@ -1,0 +1,10 @@
+{
+  "user_id": "user-9",
+  "location": { "district": "I", "lat": 18.0, "lon": 83.0 },
+  "job": { "task_type": "plough", "crop": "millet", "area_hectares": 0.8, "soil_type": "loam", "terrain": "flat", "start_date": "2025-12-06", "duration_days": 1, "special_requirements": [] },
+  "renter": { "budget_per_day": 100.0, "experience_level": "novice", "preferred_brands": [], "accepts_operator": false },
+  "inventory": [
+    { "machine_id": "m-9", "type": "mini-tractor", "make": "MiniFarm", "model": "M-9", "power_hp": 12, "implements": ["plough"], "min_rental_per_day": 80.0, "availability": [{"from":"2025-12-01","to":"2025-12-31"}], "terrain_suitability":["flat"], "suitable_tasks":["plough"], "operator_required": false, "skill_required": "novice", "rating": 3.2 }
+  ],
+  "context": { "weather_forecast": { "precip_mm_next_7_days": 0 }, "distance_to_owner_km": 2 }
+}

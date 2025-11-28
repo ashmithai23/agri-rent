@@ -1,0 +1,10 @@
+{
+  "user_id": "user-8",
+  "location": { "district": "H", "lat": 17.0, "lon": 82.0 },
+  "job": { "task_type": "sowing", "crop": "soybean", "area_hectares": 1.2, "soil_type": "silty", "terrain": "flat", "start_date": "2025-12-03", "duration_days": 1, "special_requirements": [] },
+  "renter": { "budget_per_day": 150.0, "experience_level": "novice", "preferred_brands": [], "accepts_operator": true },
+  "inventory": [
+    { "machine_id": "m-8", "type": "seeder", "make": "SeedRight", "model": "S-10", "power_hp": 15, "implements": ["sowing"], "min_rental_per_day": 120.0, "availability": [{"from":"2025-12-01","to":"2025-12-10"}], "terrain_suitability":["flat"], "suitable_tasks":["sowing"], "operator_required": false, "skill_required": "novice", "rating": 3.8 }
+  ],
+  "context": { "weather_forecast": { "precip_mm_next_7_days": 0 }, "distance_to_owner_km": 1 }
+}

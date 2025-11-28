@@ -1,0 +1,10 @@
+{
+  "user_id": "user-4",
+  "location": { "district": "D", "lat": 10.0, "lon": 75.0 },
+  "job": { "task_type": "plough", "crop": "sorghum", "area_hectares": 4.0, "soil_type": "loam", "terrain": "flat", "start_date": "2025-12-10", "duration_days": 2, "special_requirements": [] },
+  "renter": { "budget_per_day": 200.0, "experience_level": "novice", "preferred_brands": [], "accepts_operator": false },
+  "inventory": [
+    { "machine_id": "m-4", "type": "tractor", "make": "OldFarm", "model": "T-20", "power_hp": 25, "implements": ["plough"], "min_rental_per_day": 250.0, "availability": [{"from":"2025-12-05","to":"2025-12-20"}], "terrain_suitability":["flat"], "suitable_tasks":["plough"], "operator_required": false, "skill_required": "novice", "rating": 3.5 }
+  ],
+  "context": { "weather_forecast": { "precip_mm_next_7_days": 2 }, "distance_to_owner_km": 50 }
+}

@@ -1,0 +1,10 @@
+{
+  "user_id": "user-3",
+  "location": { "district": "C", "lat": 11.5, "lon": 76.5 },
+  "job": { "task_type": "rotavation", "crop": "maize", "area_hectares": 3.5, "soil_type": "sandy", "terrain": "hilly", "start_date": "2025-11-30", "duration_days": 3, "special_requirements": [] },
+  "renter": { "budget_per_day": 300.0, "experience_level": "novice", "preferred_brands": [], "accepts_operator": true },
+  "inventory": [
+    { "machine_id": "m-3", "type": "rotavator", "make": "SoilTech", "model": "R-50", "power_hp": 30, "implements": ["rotavation"], "min_rental_per_day": 350.0, "availability": [{"from":"2025-11-25","to":"2025-12-05"}], "terrain_suitability":["flat"], "suitable_tasks":["rotavation"], "operator_required": false, "skill_required": "intermediate", "rating": 3.9 }
+  ],
+  "context": { "weather_forecast": { "precip_mm_next_7_days": 0 }, "distance_to_owner_km": 5 }
+}

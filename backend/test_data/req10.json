@@ -1,0 +1,10 @@
+{
+  "user_id": "user-10",
+  "location": { "district": "J", "lat": 19.0, "lon": 84.0 },
+  "job": { "task_type": "harvest", "crop": "wheat", "area_hectares": 2.0, "soil_type": "silty", "terrain": "flat", "start_date": "2025-12-08", "duration_days": 2, "special_requirements": [] },
+  "renter": { "budget_per_day": 900.0, "experience_level": "expert", "preferred_brands": ["HarvestPro"], "accepts_operator": true },
+  "inventory": [
+    { "machine_id": "m-10", "type": "harvester", "make": "HarvestPro", "model": "HP-XL", "power_hp": 140, "implements": ["harvest"], "min_rental_per_day": 850.0, "availability": [{"from":"2025-12-05","to":"2025-12-15"}], "terrain_suitability":["flat"], "suitable_tasks":["harvest"], "operator_required": true, "skill_required": "expert", "rating": 4.9 }
+  ],
+  "context": { "weather_forecast": { "precip_mm_next_7_days": 0 }, "distance_to_owner_km": 20 }
+}
